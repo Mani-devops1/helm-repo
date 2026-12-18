@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  flm:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-12-18T21:11:24.086930628Z"
+    description: A Helm chart for Kubernetes
+    digest: 5268ec4b8d8ce975b2c2c250fa9e96a8c0ef6074081736516cbb7ad79f62f882
+    name: flm
+    type: application
+    urls:
+    - flm-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-18T21:11:24.086071876Z"
